@@ -1,0 +1,28 @@
+# ---- Dados do cofre: NUNCA versionar ----
+vault.json
+vault.anterior.json
+account.json
+account.anterior.json
+recovery.key
+sync.json
+*.pmbackup
+backups/
+
+# ---- Desktop (Go) ----
+/desktop/*.exe
+/desktop/pmcheck
+*.test
+
+# ---- Android ----
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/.idea/
+/android/.kotlin/
+/android/captures/
+*.iml
+
+# ---- SO / editores ----
+.DS_Store
+Thumbs.db
